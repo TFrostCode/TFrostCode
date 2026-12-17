@@ -16,5 +16,5 @@
 
 # 💻 Tech Stack:
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,ts,nestjs,mysql,postgresql,tailwind,git,react,bash,linux" />
+    <img src="https://skillicons.dev/icons?i=ts,nestjs,react,angular,mysql,postgresql,tailwind,git,bash,linux" />
 </a>
